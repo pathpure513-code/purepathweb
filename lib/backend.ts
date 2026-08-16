@@ -1,4 +1,4 @@
-// lib/backend.ts
+// lib/backend.ts test
 // Server-side only — BACKEND_URL never gets exposed to the client since this
 // file is only ever imported by app/api/* route handlers, not client components.
 
